@@ -73,6 +73,7 @@ Step 7:
 
 
  ## OUTPUT
+<img width="1203" height="681" alt="Edm 1 2 output" src="https://github.com/user-attachments/assets/a265b22a-bc7c-4d6c-824b-b79da6cc172e" />
 
  
  
