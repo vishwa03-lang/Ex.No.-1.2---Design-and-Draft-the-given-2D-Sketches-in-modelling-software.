@@ -27,10 +27,10 @@
 
 Step 3:
 1.Then draw a 60mm line from the centre to the bottom and top and also from that point draw a 50mm line leftwards.
-2.<img width="1920" height="1080" alt="Screenshot 2026-11-17 222810" src="https://github.com/user-attachments/assets/a37f2866-6770-4f34-9a2a-d1cbf4041108" />
+
 3. Then draw a 42mm and 30mm cirlce at the bottom point line.
 4. Then draw a 30mm and 40mm circle at the middle line point.
-5. <img width="1920" height="1080" alt="Screenshot 2026-11-17 223044" src="https://github.com/user-attachments/assets/bb5e51de-dd77-4469-bc09-c880a4c6fe48" />
+
 
 
 
