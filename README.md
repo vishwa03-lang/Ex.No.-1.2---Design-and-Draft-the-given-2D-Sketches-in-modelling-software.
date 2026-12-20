@@ -13,15 +13,15 @@
  step 1:
  1. Select the new file to draw the new sketch and draw at the frontside.
  2. Draw a four circles of 32mm,80mm,42mm and 64mm.
- 3.<img width="1920" height="1080" alt="Screenshot 2026-11-17 222054" src="https://github.com/user-attachments/assets/fcfc6ba4-dc69-41b8-a1b1-760abcd3d215" />
+  
 
 
  Step 2:
  1. Draw a small line between 80mm circle and 42mm circle.
  2. Then by using circular pattern make six pattern like that.
- 3. <img width="1920" height="1080" alt="Screenshot 2026-11-17 222438" src="https://github.com/user-attachments/assets/3e4b3585-ce00-4935-a158-310be996a1e1" />
+
  4. cut the unwanted parts after finishing.
- 5. <img width="1920" height="1080" alt="Screenshot 2026-11-17 222623" src="https://github.com/user-attachments/assets/7122f7f7-0d47-481d-b595-820b9f84ca89" />
+
 
 
 
