@@ -60,7 +60,7 @@ Step 6:
 
 Step 7:
 1.Extrude it 20mm.
-2.<img width="1920" height="1080" alt="Screenshot 2026-11-17 224345" src="https://github.com/user-attachments/assets/961689ee-6678-439e-b9ad-0e72efd370bb" />
+
 
 
 
@@ -73,8 +73,6 @@ Step 7:
 
 
  ## OUTPUT
- <img width="1920" height="1080" alt="Screenshot 2026-11-17 224345" src="https://github.com/user-attachments/assets/0ea0f0ab-5277-414e-8f92-99cf45e8a518" />
- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b64d2ecb-7ed4-4462-ad3c-1376664bfcdd" />
 
  
  
