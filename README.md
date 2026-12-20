@@ -20,7 +20,7 @@
  1. Draw a small line between 80mm circle and 42mm circle.
  2. Then by using circular pattern make six pattern like that.
 
- 4. cut the unwanted parts after finishing.
+ 3. cut the unwanted parts after finishing.
 
 
 
@@ -28,8 +28,8 @@
 Step 3:
 1.Then draw a 60mm line from the centre to the bottom and top and also from that point draw a 50mm line leftwards.
 
-3. Then draw a 42mm and 30mm cirlce at the bottom point line.
-4. Then draw a 30mm and 40mm circle at the middle line point.
+2. Then draw a 42mm and 30mm cirlce at the bottom point line.
+3. Then draw a 30mm and 40mm circle at the middle line point.
 
 
 
